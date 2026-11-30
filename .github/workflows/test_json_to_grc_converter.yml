@@ -16,7 +16,7 @@ jobs:
 
     - name: Setup MSVC
       if: runner.os == 'Windows'
-      uses: ilammy/msvc-dev-cmd@v2
+      uses: ilammy/msvc-dev-cmd@v1.13.0
 
     - name: Set up Python
       uses: actions/setup-python@v6
